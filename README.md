@@ -1,15 +1,18 @@
-# MediCare – Frontend
+# MediCare – Clinic Management System
 
-The frontend application of MediCare, a clinic management system built with React.js and Vite.
+A full-stack medical clinic management application developed with **React.js** and **Laravel**.
 
-## About
+## About the Project
 
-MediCare provides a user-friendly interface for managing the daily activities of a medical clinic.
+MediCare is a web-based application designed to simplify and organize the daily operations of a medical clinic.
 
-It communicates with a Laravel REST API to manage clinic data and user authentication.
+It provides a centralized platform for managing patients, doctors, appointments, consultations, medical records, invoices, and payments.
 
-## Technologies
+The application includes role-based access control to ensure that each user can access only the features authorized for their role.
 
+## Technologies Used
+
+**Frontend**
 - React.js
 - Vite
 - JavaScript
@@ -18,47 +21,82 @@ It communicates with a Laravel REST API to manage clinic data and user authentic
 - Lucide React
 - CSS
 
-## Features
+**Backend**
+- Laravel
+- PHP
+- MySQL
+- REST API
+- Laravel Sanctum
 
-- Login and authentication
-- Role-based navigation
-- Dashboard
+## Main Features
+
+- User authentication and authorization
+- Role-based access control
+- Dashboard with statistics
 - Patient management
 - Doctor management
-- Appointment management
+- Appointment scheduling and management
 - Consultation management
-- Medical records
-- Invoices
-- Payments
-- Notifications
+- Medical records management
+- Invoice management
+- Payment tracking
+- Notifications system
+- Search and data management
+
+## User Roles
+
+- **Admin:** Full system management.
+- **Doctor:** Access to assigned patients, appointments, consultations, and medical records.
+- **Receptionist:** Patient registration, appointment management, and payment operations.
+- **Patient:** Access to personal appointments and notifications.
 
 ## Installation
 
-Clone the project, then install dependencies:
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ayajokh076/medicare-frontend.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd medicare-frontend
+```
+
+### 3. Install dependencies
 
 ```bash
 npm install
 ```
 
-## Run the Development Server
+### 4. Start the development server
 
 ```bash
 npm run dev
 ```
 
-Open the application at:
+Open your browser at:
 
 http://localhost:5173
 
 ## Backend API
 
-The frontend communicates with the Laravel backend:
+The frontend communicates with the Laravel REST API.
+
+Backend repository:
+
+https://github.com/ayajokh076/medicare-api
+
+Default API URL:
 
 http://127.0.0.1:8000/api
 
-## Build
+Make sure the Laravel backend is running before using the application.
 
-To create a production build:
+## Production Build
+
+To generate an optimized production build:
 
 ```bash
 npm run build
@@ -68,15 +106,38 @@ npm run build
 
 ```text
 src/
+├── assets/
 ├── components/
+│   ├── Layout.jsx
+│   ├── RequireAuth.jsx
+│   └── RequireRole.jsx
 ├── context/
+│   └── AuthContext.jsx
 ├── pages/
+│   ├── Dashboard.jsx
+│   ├── Patients.jsx
+│   ├── Doctors.jsx
+│   ├── Appointments.jsx
+│   ├── Consultations.jsx
+│   ├── MedicalRecords.jsx
+│   ├── Invoices.jsx
+│   ├── Payments.jsx
+│   ├── Notifications.jsx
+│   └── Users.jsx
 ├── services/
+│   └── api.js
 ├── App.jsx
-├── main.jsx
-└── index.css
+├── App.css
+├── index.css
+└── main.jsx
 ```
 
 ## Project Status
 
-Developed as part of the MediCare full-stack clinic management project.
+Completed – Developed as part of a full-stack clinic management project.
+
+## Author
+
+**Aya ELJOKH**
+
+GitHub: https://github.com/ayajokh076
